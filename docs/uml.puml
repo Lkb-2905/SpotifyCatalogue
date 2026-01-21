@@ -1,0 +1,17 @@
+@startuml
+class Track
+class Playlist
+class Db
+class Importer
+class Player
+class Ui
+
+Playlist "1" o-- "*" Track
+Db --> Track
+Db --> Playlist
+Importer --> Track
+Player --> Track
+Ui --> Db
+Ui --> Importer
+Ui --> Player
+@enduml

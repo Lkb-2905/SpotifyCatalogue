@@ -1,0 +1,6 @@
+/spotify_catalogue.exe
+*.o
+*.obj
+*.exe
+*.log
+*.tmp

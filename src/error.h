@@ -1,0 +1,12 @@
+#ifndef SPOTIFY_CATALOGUE_ERROR_H
+#define SPOTIFY_CATALOGUE_ERROR_H
+
+typedef enum {
+    APP_OK = 0,
+    APP_ERR_INVALID_ARG,
+    APP_ERR_IO,
+    APP_ERR_DB,
+    APP_ERR_NOT_IMPLEMENTED
+} AppError;
+
+#endif
